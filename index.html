@@ -50,13 +50,13 @@ h2{margin-top:36px;border-left:3px solid var(--acc);padding-left:10px}
 <div class="card"><h3>📷 Media</h3>Camera, call audio, video, sensors, BT/NFC firmware loading guaranteed — Android firmware paths built into the kernel.</div>
 <div class="card"><h3>🔒 Security</h3>Mali CVE-2022-38181 blocked, JIT aliasing disallowed. GPL-2.0, sources published.</div>
 <div class="card"><h3>🎮 NetHunter</h3>USB HID attacks via configfs, WiFi monitor mode (OTG adapters), mass storage, TUN, full netfilter.</div>
-<div class="card"><h3>📦 Installer</h3>AnyKernel3 zip — flashes boot only, ramdisk &amp; DTB preserved. TWRP → Install → done.</div>
+<div class="card"><h3>📦 Install</h3>Raw kernel image (<code>boot.img</code>) in Releases — for advanced users. Build your own AnyKernel3 zip from sources if needed.</div>
 </div>
 <table><tr><th>Device</th><th>Model</th><th>Codename</th></tr>
 <tr><td>Galaxy S8</td><td>SM-G950F</td><td><code>dreamlte</code></td></tr>
 <tr><td>Galaxy S8+</td><td>SM-G955F</td><td><code>dream2lte</code></td></tr>
 <tr><td>Galaxy Note8</td><td>SM-N950F</td><td><code>greatlte</code></td></tr></table>
-<p><b>Install:</b> download the AnyKernel3 zip from Releases → TWRP → Install → reboot. Verify <code>uname -r</code> = <code>4.4.302-catgroupmeow-v3.4</code>.</p>
+<p><b>Install:</b> raw <code>boot.img</code> is available in Releases (advanced users — you need your own ramdisk/DTB) or build the kernel from source and pack your own AnyKernel3 zip. Ready flashable zips are <b>not</b> distributed. Verify <code>uname -r</code> = <code>4.4.302-catgroupmeow-v3.4</code>.</p>
 
 <h2 id="ru">Русский</h2>
 <p>Кастомное ядро для <b>Samsung Galaxy S8 / S8+ / Note8</b> на LineageOS 21. Без паник, с root, с усилением безопасности.</p>
@@ -66,9 +66,9 @@ h2{margin-top:36px;border-left:3px solid var(--acc);padding-left:10px}
 <div class="card"><h3>📷 Медиа</h3>Прошивки камеры, звука звонков, видео и датчиков грузятся всегда — пути вшиты в ядро.</div>
 <div class="card"><h3>🔒 Безопасность</h3>CVE-2022-38181 закрыт, JIT-алиасы запрещены. GPL-2.0, исходники открыты.</div>
 <div class="card"><h3>🎮 NetHunter</h3>USB HID-атаки, Wi-Fi монитор через OTG, mass storage, TUN, netfilter.</div>
-<div class="card"><h3>📦 Установщик</h3>AnyKernel3 zip — льёт только boot, ramdisk/DTB сохраняются. TWRP → Install.</div>
+<div class="card"><h3>📦 Установка</h3>Сырой образ ядра (<code>boot.img</code>) в Releases — для опытных. Свой AnyKernel3-zip собери из исходников.</div>
 </div>
-<p><b>Установка:</b> скачай zip из Releases → TWRP → Install → ребут. Проверь <code>uname -r</code> = <code>4.4.302-catgroupmeow-v3.4</code>.</p>
+<p><b>Установка:</b> сырой <code>boot.img</code> лежит в Releases (для опытных — нужен свой ramdisk/DTB) или собери ядро из исходников и упакуй свой AnyKernel3-zip. Готовые прошиваемые zip <b>не</b> распространяются. Проверь <code>uname -r</code> = <code>4.4.302-catgroupmeow-v3.4</code>.</p>
 
 <h2 id="zh">中文</h2>
 <p>适用于 <b>三星 Galaxy S8 / S8+ / Note8</b>（LineageOS 21）的自定义内核。无内核恐慌、已 root、安全加固。</p>
@@ -78,9 +78,9 @@ h2{margin-top:36px;border-left:3px solid var(--acc);padding-left:10px}
 <div class="card"><h3>📷 多媒体</h3>相机、通话音频、视频、传感器固件加载有保障 — 固件路径内置内核。</div>
 <div class="card"><h3>🔒 安全</h3>封堵 CVE-2022-38181，禁止 JIT 别名。GPL-2.0 开源。</div>
 <div class="card"><h3>🎮 NetHunter</h3>USB HID 攻击、Wi-Fi 监听模式（OTG 网卡）、大容量存储、TUN、netfilter。</div>
-<div class="card"><h3>📦 安装包</h3>AnyKernel3 zip — 仅刷 boot，保留 ramdisk/DTB。TWRP 刷入即可。</div>
+<div class="card"><h3>📦 安装</h3>原始内核镜像（<code>boot.img</code>）在 Releases — 面向高级用户。如需刷机包，请自行从源码打包 AnyKernel3 zip。</div>
 </div>
-<p><b>安装：</b>从 Releases 下载 zip → TWRP 刷入 → 重启。检查 <code>uname -r</code> = <code>4.4.302-catgroupmeow-v3.4</code>。</p>
+<p><b>安装：</b>原始 <code>boot.img</code> 已发布在 Releases（高级用户 — 需自备 ramdisk/DTB），或从源码自行编译内核并打包自己的 AnyKernel3 zip。不提供现成的刷机 zip。检查 <code>uname -r</code> = <code>4.4.302-catgroupmeow-v3.4</code>。</p>
 
 <footer>
 <p>License: GPL-2.0 · Linux® is a trademark of Linus Torvalds · Samsung/Exynos trademarks of their owners. Not affiliated with Samsung or LineageOS.</p>
