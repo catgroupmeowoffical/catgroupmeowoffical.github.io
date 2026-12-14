@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CGM-8895 Kernel — Custom Linux kernel for Galaxy S8/S8+/Note8</title>
+<meta name="description" content="Custom Linux 4.4.302 kernel for Samsung Galaxy S8/S8+/Note8 (Exynos 8895) with KernelSU and NetHunter features. Stable, panic-free, hardened.">
+<link rel="icon" type="image/png" href="avatar.png">
+<style>
+:root{--bg:#0f1722;--card:#1a2332;--acc:#2dd4bf;--txt:#e6edf3;--mut:#8b98a9}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:'Segoe UI',system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:1000px;margin:0 auto;padding:24px}
+header{display:flex;align-items:center;gap:16px;padding:32px 0}
+header img{width:72px;height:72px;border-radius:16px}
+h1{font-size:1.9rem}
+h1 small{display:block;color:var(--acc);font-weight:400;font-size:1rem}
+.badge{display:inline-block;background:#123c36;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:2px 12px;font-size:.85rem;margin-top:6px}
+nav{margin:12px 0 0}
+nav a{color:var(--acc);text-decoration:none;margin-right:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:24px 0}
+.card{background:var(--card);border-radius:12px;padding:18px;border:1px solid #26313f}
+.card h3{color:var(--acc);margin-bottom:8px;font-size:1.05rem}
+table{width:100%;border-collapse:collapse;margin:12px 0;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid #26313f}
+th{color:var(--acc);font-weight:600}
+code{background:#0b1119;padding:2px 7px;border-radius:6px;color:var(--acc);font-size:.9em}
+ol{margin:12px 0 12px 22px}
+footer{margin-top:40px;padding:24px 0;color:var(--mut);font-size:.85rem;border-top:1px solid #26313f}
+footer a{color:var(--acc)}
+h2{margin-top:36px;border-left:3px solid var(--acc);padding-left:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<img src="avatar.png" alt="logo">
+<div>
+<h1>CGM-8895 Kernel <small>Linux 4.4.302 · Exynos 8895 · KernelSU · NetHunter</small></h1>
+<span class="badge">STABLE · v3.4</span>
+<nav><a href="#en">English</a><a href="#ru">Русский</a><a href="#zh">中文</a><a href="https://github.com/catgroupmeowoffical">GitHub</a></nav>
+</div>
+</header>
+
+<h2 id="en">English</h2>
+<p>Custom Linux kernel for <b>Samsung Galaxy S8 / S8+ / Note8</b> on LineageOS 21. Panic-free, rooted, hardened.</p>
+<div class="grid">
+<div class="card"><h3>🛡 Stability</h3>Panic amplifiers disabled, readable panic traces, anti-ANR package scanning. Phone-verified: zero spontaneous reboots.</div>
+<div class="card"><h3>🔓 Root</h3>KernelSU v3.1.0 manual hooks — works where standard KSU fails (4.4 arm64). Hardened against UAF/race conditions.</div>
+<div class="card"><h3>📷 Media</h3>Camera, call audio, video, sensors, BT/NFC firmware loading guaranteed — Android firmware paths built into the kernel.</div>
+<div class="card"><h3>🔒 Security</h3>Mali CVE-2022-38181 blocked, JIT aliasing disallowed. GPL-2.0, sources published.</div>
+<div class="card"><h3>🎮 NetHunter</h3>USB HID attacks via configfs, WiFi monitor mode (OTG adapters), mass storage, TUN, full netfilter.</div>
+<div class="card"><h3>📦 Installer</h3>AnyKernel3 zip — flashes boot only, ramdisk &amp; DTB preserved. TWRP → Install → done.</div>
+</div>
+<table><tr><th>Device</th><th>Model</th><th>Codename</th></tr>
+<tr><td>Galaxy S8</td><td>SM-G950F</td><td><code>dreamlte</code></td></tr>
+<tr><td>Galaxy S8+</td><td>SM-G955F</td><td><code>dream2lte</code></td></tr>
+<tr><td>Galaxy Note8</td><td>SM-N950F</td><td><code>greatlte</code></td></tr></table>
+<p><b>Install:</b> download the AnyKernel3 zip from Releases → TWRP → Install → reboot. Verify <code>uname -r</code> = <code>4.4.302-catgroupmeow-v3.4</code>.</p>
+
+<h2 id="ru">Русский</h2>
+<p>Кастомное ядро для <b>Samsung Galaxy S8 / S8+ / Note8</b> на LineageOS 21. Без паник, с root, с усилением безопасности.</p>
+<div class="grid">
+<div class="card"><h3>🛡 Стабильность</h3>Паники побеждены, дампы читаемые, ANR устранены. Проверено на телефоне.</div>
+<div class="card"><h3>🔓 Root</h3>KernelSU manual hooks — работает даже на старом 4.4 arm64. Гонки и UAF закрыты.</div>
+<div class="card"><h3>📷 Медиа</h3>Прошивки камеры, звука звонков, видео и датчиков грузятся всегда — пути вшиты в ядро.</div>
+<div class="card"><h3>🔒 Безопасность</h3>CVE-2022-38181 закрыт, JIT-алиасы запрещены. GPL-2.0, исходники открыты.</div>
+<div class="card"><h3>🎮 NetHunter</h3>USB HID-атаки, Wi-Fi монитор через OTG, mass storage, TUN, netfilter.</div>
+<div class="card"><h3>📦 Установщик</h3>AnyKernel3 zip — льёт только boot, ramdisk/DTB сохраняются. TWRP → Install.</div>
+</div>
+<p><b>Установка:</b> скачай zip из Releases → TWRP → Install → ребут. Проверь <code>uname -r</code> = <code>4.4.302-catgroupmeow-v3.4</code>.</p>
+
+<h2 id="zh">中文</h2>
+<p>适用于 <b>三星 Galaxy S8 / S8+ / Note8</b>（LineageOS 21）的自定义内核。无内核恐慌、已 root、安全加固。</p>
+<div class="grid">
+<div class="card"><h3>🛡 稳定性</h3>修复内核恐慌问题，日志可读，无 ANR 卡顿。真机验证稳定。</div>
+<div class="card"><h3>🔓 Root</h3>KernelSU manual hooks — 在旧版 4.4 arm64 内核上也能运行，竞态与 UAF 已修复。</div>
+<div class="card"><h3>📷 多媒体</h3>相机、通话音频、视频、传感器固件加载有保障 — 固件路径内置内核。</div>
+<div class="card"><h3>🔒 安全</h3>封堵 CVE-2022-38181，禁止 JIT 别名。GPL-2.0 开源。</div>
+<div class="card"><h3>🎮 NetHunter</h3>USB HID 攻击、Wi-Fi 监听模式（OTG 网卡）、大容量存储、TUN、netfilter。</div>
+<div class="card"><h3>📦 安装包</h3>AnyKernel3 zip — 仅刷 boot，保留 ramdisk/DTB。TWRP 刷入即可。</div>
+</div>
+<p><b>安装：</b>从 Releases 下载 zip → TWRP 刷入 → 重启。检查 <code>uname -r</code> = <code>4.4.302-catgroupmeow-v3.4</code>。</p>
+
+<footer>
+<p>License: GPL-2.0 · Linux® is a trademark of Linus Torvalds · Samsung/Exynos trademarks of their owners. Not affiliated with Samsung or LineageOS.</p>
+<p><a href="https://github.com/catgroupmeowoffical/cgm-8895-nethunter-ksu">Source repository</a> · <a href="https://github.com/catgroupmeowoffical">GitHub profile</a></p>
+</footer>
+</div>
+</body>
+</html>
